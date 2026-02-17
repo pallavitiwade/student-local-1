@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student local 1</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+        integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"/>
+        <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <header class="bg-primary text-light p-3 mb-5">
+        <h3 class="m-0 text-center"><strong><u>Student local 1</u></strong></h3>
+    </header>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-4 mb-md-0">
+                <div class="card">
+                    <div class="card-body">
+                        <form id="stdform">
+                            <div class="form-group">
+                                <label for="fname">First Name<sup>*</sup></label>
+                                <input type="text" class="form-control" id="fname" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="lname">Last Name<sup>*</sup></label>
+                                <input type="text" class="form-control" id="lname" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="Email">Email<sup>*</sup></label>
+                                <input type="text" class="form-control" id="email" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact">Contact<sup>*</sup></label>
+                                <input type="text" class="form-control" id="contact" class="form-control">
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="Addbtn">Add student</button>
+
+                            <button type="button" class="btn btn-primary btn-block" id="updatebtn">update
+                                </button>
+                        </form>
+
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-md-8">
+                <table class="table table-bordered text-center bg-light">
+                    <thead>
+                        <tr>
+                            <th>SR.No</th>
+                            <th>FullName</th>
+                            <th>Email</th>
+                            <th>contact</th>
+                            <th>Edit</th>
+                            <th>Remove</th>
+                        </tr>
+                    </thead>
+                    <tbody id="stdcontainer" class="text-primary">
+                        <tr>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+
+                        </tr>
+                    </tbody>
+                    </thead>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/js/app.js"></script>
+</body>
+
+</html>
